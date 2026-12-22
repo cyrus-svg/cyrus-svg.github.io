@@ -8,8 +8,8 @@
   <meta property="og:title" content="Cyrus · Zhichao Deng">
   <meta property="og:description" content="Pharmacy × AI · Molecular discovery · Scientific agents">
   <title>Cyrus · Zhichao Deng</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#work"><span data-en>Skip to work</span><span data-zh hidden>跳到研究内容</span></a>
@@ -19,17 +19,19 @@
       <a href="#about"><span data-en>About</span><span data-zh hidden>关于</span></a>
       <a href="#work"><span data-en>Work</span><span data-zh hidden>研究</span></a>
       <a href="#path"><span data-en>Path</span><span data-zh hidden>经历</span></a>
+      <a href="#honors"><span data-en>Honors</span><span data-zh hidden>荣誉</span></a>
     </nav>
     <div class="header-actions">
       <a href="https://github.com/cyrus-svg" target="_blank" rel="noreferrer">GitHub ↗</a>
       <button class="language-toggle" type="button" aria-label="Switch language to Chinese" aria-pressed="false">中 / EN</button>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">Menu</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span data-en>Menu</span><span data-zh hidden>菜单</span></button>
     </div>
   </header>
   <nav id="mobile-menu" class="mobile-menu" hidden aria-label="Mobile navigation">
     <a href="#about"><span data-en>About</span><span data-zh hidden>关于</span></a>
     <a href="#work"><span data-en>Work</span><span data-zh hidden>研究</span></a>
     <a href="#path"><span data-en>Path</span><span data-zh hidden>经历</span></a>
+    <a href="#honors"><span data-en>Honors</span><span data-zh hidden>荣誉</span></a>
     <a href="https://github.com/cyrus-svg" target="_blank" rel="noreferrer">GitHub ↗</a>
   </nav>
 
@@ -53,7 +55,7 @@
         <h2 id="about-title"><span data-en>I work where<br>pharmacy meets computation.</span><span data-zh hidden>我在药学与计算的<br>交叉处工作。</span></h2>
         <div class="about-grid">
           <p class="lead"><span data-en>I study Pharmacy and pursue a second degree in Artificial Intelligence at Peking University.</span><span data-zh hidden>我在北京大学学习药学，同时修读人工智能第二学位。</span></p>
-          <p><span data-en>My interest in AI began with a practical question. If a new drug takes years to develop, which parts of the search can computation make faster? I build and evaluate tools for target identification, molecular discovery, and scientific research workflows.</span><span data-zh hidden>我对 AI 的兴趣来自一个很实际的问题。如果一款新药需要多年研发，计算可以让其中哪些环节更快？我关注靶点识别、分子发现和科研流程中的工具构建与评测。</span></p>
+          <p><span data-en>For MGTbind, I turned experimental results from papers into tables. When I started working on GenFish, I kept thinking about the empty cells. Did a molecule and a protein show no interaction, or had no one tested the pair?</span><span data-zh hidden>做 MGTbind 时，我把论文里的实验记录整理成表格。后来做 GenFish，我开始关心表里的空格。一个分子和一种蛋白之间没有记录，是因为它们没有相互作用，还是根本没人测过？</span></p>
         </div>
       </div>
     </section>
@@ -65,18 +67,42 @@
         <div class="work-list">
           <article class="work-row featured">
             <div class="work-number">01</div>
-            <div class="work-main"><p class="work-type">GENERATIVE RETRIEVAL · CO-FIRST AUTHOR</p><h3>GenFish</h3><p><span data-en>Can a model find the proteins a small molecule may act on when the bioactivity record is incomplete? GenFish ranks candidate targets without treating every unmeasured pair as a negative.</span><span data-zh hidden>当生物活性记录不完整时，模型能否找到一个小分子可能作用的蛋白？GenFish 对候选靶点进行排序，不把所有未测组合直接当成负样本。</span></p><a class="row-link" href="https://arxiv.org/abs/2610.24458" target="_blank" rel="noreferrer"><span data-en>Read the preprint</span><span data-zh hidden>阅读预印本</span><span>↗</span></a></div>
+            <div class="work-main">
+              <p class="work-type"><span data-en>Generative retrieval · Co-first author, listed first</span><span data-zh hidden>生成式检索 · 共同第一作者，署名第一</span></p>
+              <h3>GenFish</h3>
+              <p><span data-en>Which proteins might a small molecule act on? I helped build GenFish to rank candidate targets even when experimental data are sparse.</span><span data-zh hidden>给定一个小分子，它可能作用于哪些蛋白？我参与开发了 GenFish，在实验数据稀疏的情况下为候选靶点排序。</span></p>
+              <a class="row-link" href="https://arxiv.org/abs/2610.24458" target="_blank" rel="noreferrer"><span data-en>Read the preprint</span><span data-zh hidden>阅读预印本</span><span>↗</span></a>
+            </div>
             <div class="work-aside"><strong>20,431</strong><span data-en>human proteins</span><span data-zh hidden>种人类蛋白</span><strong>198</strong><span data-en>held-out molecules</span><span data-zh hidden>个留出分子</span></div>
           </article>
           <article class="work-row">
             <div class="work-number">02</div>
-            <div class="work-main"><p class="work-type">SCIENTIFIC AGENTS</p><h3>PharmPilot</h3><p><span data-en>Evaluating how research agents search, plan, and revise their strategies across computational drug-discovery tasks.</span><span data-zh hidden>评估科研智能体如何在计算药物研发任务中搜索、规划并调整策略。</span></p><a class="row-link" href="https://arxiv.org/abs/2611.07653" target="_blank" rel="noreferrer"><span data-en>Read the related paper</span><span data-zh hidden>阅读相关论文</span><span>↗</span></a></div>
-            <div class="work-aside plain">RESEARCH</div>
+            <div class="work-main">
+              <p class="work-type"><span data-en>Scientific agents</span><span data-zh hidden>科研智能体</span></p>
+              <h3>PharmPilot</h3>
+              <p><span data-en>How do an agent’s strategies change over successive rounds of search? I compared strategies across rounds and tested promising ones on held-out data.</span><span data-zh hidden>多轮搜索之后，智能体提出的策略会如何变化？我比较了各轮策略的表现，并在独立验证集上评估候选策略。</span></p>
+            </div>
+            <div class="work-aside plain"><span data-en>Research</span><span data-zh hidden>研究项目</span></div>
           </article>
           <article class="work-row">
             <div class="work-number">03</div>
-            <div class="work-main"><p class="work-type">OPEN DATABASE · NAR</p><h3>MGTbind</h3><p><span data-en>Curating and standardizing molecular glue ternary interactome data from scientific literature.</span><span data-zh hidden>从科研文献中提取、清洗并标准化分子胶三元互作数据。</span></p><a class="row-link" href="https://doi.org/10.1093/nar/gkaf1075" target="_blank" rel="noreferrer"><span data-en>View publication</span><span data-zh hidden>查看论文</span><span>↗</span></a></div>
-            <div class="work-aside plain">DATABASE</div>
+            <div class="work-main">
+              <p class="work-type"><span data-en>Scientific agents · Co-author</span><span data-zh hidden>科研智能体 · 合著</span></p>
+              <h3>PharmAgents2</h3>
+              <p><span data-en>Towards Autonomous End-to-End Drug Discovery</span><span data-zh hidden>探索如何让智能体自主完成端到端的药物发现流程。</span></p>
+              <a class="row-link" href="https://arxiv.org/abs/2611.07653" target="_blank" rel="noreferrer"><span data-en>Read the preprint</span><span data-zh hidden>阅读预印本</span><span>↗</span></a>
+            </div>
+            <div class="work-aside plain"><span data-en>Preprint</span><span data-zh hidden>预印本</span></div>
+          </article>
+          <article class="work-row">
+            <div class="work-number">04</div>
+            <div class="work-main">
+              <p class="work-type"><span data-en>Open database · NAR</span><span data-zh hidden>开放数据库 · NAR</span></p>
+              <h3>MGTbind</h3>
+              <p><span data-en>I curated and standardized data on molecular glue ternary interactions from the scientific literature.</span><span data-zh hidden>我从科研文献中提取、清洗并标准化分子胶三元互作数据。</span></p>
+              <a class="row-link" href="https://doi.org/10.1093/nar/gkaf1075" target="_blank" rel="noreferrer"><span data-en>View publication</span><span data-zh hidden>查看论文</span><span>↗</span></a>
+            </div>
+            <div class="work-aside plain"><span data-en>Database</span><span data-zh hidden>数据库</span></div>
           </article>
         </div>
       </div>
@@ -85,12 +111,91 @@
     <section id="path" class="content-section path-section" aria-labelledby="path-title">
       <div class="section-label"><span>03</span><span data-en>Path</span><span data-zh hidden>经历</span></div>
       <div class="section-content narrow">
-        <h2 id="path-title"><span data-en>Learning by<br>building things.</span><span data-zh hidden>在亲手构建中<br>学习。</span></h2>
+        <h2 id="path-title"><span data-en>Learning by<br>building things.</span><span data-zh hidden>在实践中学习。</span></h2>
         <div class="timeline">
-          <article><time>2026 — NOW</time><div><p class="timeline-org">AIPher</p><h3>Tech Intern</h3><p><span data-en>Scientific-agent evaluation and reverse target identification in industry collaborations.</span><span data-zh hidden>参与科研智能体评测，以及合作项目中的反向靶点识别。</span></p></div></article>
-          <article><time>2025 — 2026</time><div><p class="timeline-org">Silicon Valley startup</p><h3>Engineering intern</h3><p><span data-en>Built RAG and tool-calling workflows with an international team.</span><span data-zh hidden>和国际化团队一起构建 RAG 与工具调用流程。</span></p></div></article>
-          <article><time>2023 — NOW</time><div><p class="timeline-org">Peking University</p><h3>Pharmacy · Artificial Intelligence</h3><p><span data-en>B.S. studies in Pharmacy and a second degree in Artificial Intelligence in progress.</span><span data-zh hidden>药学本科在读，人工智能第二学位在读。</span></p></div></article>
+          <article>
+            <div class="period"><span data-en>2026 — Present</span><span data-zh hidden>2026 — 至今</span></div>
+            <div>
+              <p class="timeline-org">AIPher</p>
+              <h3>Tech Intern</h3>
+              <p><span data-en>I evaluate scientific agents and work on reverse target identification with industry partners.</span><span data-zh hidden>我参与科研智能体评测，也和药企合作开展反向靶点识别研究。</span></p>
+            </div>
+          </article>
+          <article>
+            <div class="period">2025.12 — 2026.03</div>
+            <div>
+              <p class="timeline-org"><span data-en>Silicon Valley startup</span><span data-zh hidden>硅谷初创公司</span></p>
+              <h3><span data-en>AI Agent Product &amp; Engineering Intern</span><span data-zh hidden>AI Agent 产品与研发实习</span></h3>
+              <p><span data-en>I compared text chunking strategies for top-k retrieval in a RAG pipeline and built a module that calls external tools and parses their results.</span><span data-zh hidden>我在 RAG 流程中比较了不同文本切分策略的 Top-K 检索效果，并开发了调用外部工具、解析返回结果的模块。</span></p>
+            </div>
+          </article>
+          <article>
+            <div class="period">2025.09 — 2026.05</div>
+            <div>
+              <p class="timeline-org"><span data-en>Peking University · School of Pharmaceutical Sciences</span><span data-zh hidden>北京大学药学院</span></p>
+              <h3><span data-en>Molecular Generation Project Lead</span><span data-zh hidden>分子生成大创项目负责人</span></h3>
+              <p><span data-en>I led an undergraduate project on graph Transformers and diffusion models. We built a prototype for generating and screening small molecules.</span><span data-zh hidden>我带队研究图 Transformer 和扩散模型，初步搭建了小分子条件生成与筛选流程。</span></p>
+            </div>
+          </article>
+          <article>
+            <div class="period"><span data-en>2023.09 — Present</span><span data-zh hidden>2023.09 — 至今</span></div>
+            <div>
+              <p class="timeline-org"><span data-en>Peking University</span><span data-zh hidden>北京大学</span></p>
+              <h3><span data-en>Pharmacy · Artificial Intelligence</span><span data-zh hidden>药学本科 · 人工智能第二学位</span></h3>
+              <p><span data-en>I expect to graduate in June 2027. A clinical research database project I worked on was selected for the second cohort of PKU’s AI Entrepreneurship Camp.</span><span data-zh hidden>预计 2027 年 6 月毕业。我参与的 AI 临床科研数据库项目入选了第二期北京大学 AI 创业营。</span></p>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section id="honors" class="content-section honors-section" aria-labelledby="honors-title">
+      <div class="section-label"><span>04</span><span data-en>Honors</span><span data-zh hidden>荣誉</span></div>
+      <div class="section-content">
+        <h2 id="honors-title"><span data-en>Selected honors.</span><span data-zh hidden>获奖记录</span></h2>
+        <h3><span data-en>Scholarships &amp; university awards</span><span data-zh hidden>奖学金与校级荣誉</span></h3>
+        <ul class="honors-list">
+          <li>
+            <div><span data-en>National Encouragement Scholarship</span><span data-zh hidden>国家励志奖学金</span></div>
+            <div class="period">2023–24 <span>·</span> 2024–25</div>
+          </li>
+          <li>
+            <div><span data-en>PKU Yanchuang Capital Scholarship</span><span data-zh hidden>北京大学燕创资本奖学金</span></div>
+            <div class="period">2023–24</div>
+          </li>
+          <li>
+            <div><span data-en>Peking University Social Work Award</span><span data-zh hidden>北京大学社会工作奖</span></div>
+            <div class="period">2024–25</div>
+          </li>
+          <li>
+            <div><span data-en>Peking University Merit Student</span><span data-zh hidden>北京大学三好学生</span></div>
+            <div class="period">2023–24</div>
+          </li>
+        </ul>
+        <h3><span data-en>Competitions</span><span data-zh hidden>竞赛</span></h3>
+        <ul class="honors-list">
+          <li>
+            <div>
+              <span data-en>iGEM · PekingHSC</span><span data-zh hidden>iGEM 国际基因工程机器大赛 · PekingHSC 队</span>
+              <p><span data-en>Our team won silver. I led the dry lab work.</span><span data-zh hidden>团队获银奖。我负责干实验部分。</span></p>
+            </div>
+            <div class="period">2026</div>
+          </li>
+          <li>
+            <div>
+              <a href="https://newsen.pku.edu.cn/news_events/news/focus/14547.html" target="_blank" rel="noreferrer"><span data-en>iGEM · PekingHSC</span><span data-zh hidden>iGEM 国际基因工程机器大赛 · PekingHSC 队</span><span aria-hidden="true"> ↗</span></a>
+              <p><span data-en>Our team won gold and earned a Best Oncology Project nomination. I contributed to Human Practices, entrepreneurship and our team wiki.</span><span data-zh hidden>团队获金奖及最佳肿瘤项目提名。我参与了人类实践、创业板块和团队 Wiki 的内容建设。</span></p>
+            </div>
+            <div class="period">2024</div>
+          </li>
+          <li>
+            <div>
+              <span data-en>China International College Students’ Innovation Competition</span><span data-zh hidden>中国国际大学生创新大赛</span>
+              <p><span data-en>I led our project to a national bronze award and first prize in the Beijing division.</span><span data-zh hidden>我担任项目负责人，团队获全国铜奖、北京赛区一等奖。</span></p>
+            </div>
+            <div class="period">2024</div>
+          </li>
+        </ul>
       </div>
     </section>
 

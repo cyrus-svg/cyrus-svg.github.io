@@ -1,14 +1,42 @@
-const languageToggle=document.querySelector('.language-toggle');
-const menuToggle=document.querySelector('.menu-toggle');
-const mobileMenu=document.querySelector('#mobile-menu');
-function setLanguage(chinese){
-  document.documentElement.lang=chinese?'zh-CN':'en';
-  document.querySelectorAll('[data-en]').forEach(node=>{node.hidden=chinese});
-  document.querySelectorAll('[data-zh]').forEach(node=>{node.hidden=!chinese});
-  languageToggle.setAttribute('aria-pressed',String(chinese));
-  languageToggle.setAttribute('aria-label',chinese?'Switch language to English':'切换到中文');
+const languageToggle = document.querySelector('.language-toggle');
+const menuToggle = document.querySelector('.menu-toggle');
+const mobileMenu = document.querySelector('#mobile-menu');
+
+function setMenu(open) {
+  const chinese = document.documentElement.lang === 'zh-CN';
+  mobileMenu.hidden = !open;
+  menuToggle.setAttribute('aria-expanded', String(open));
+  menuToggle.setAttribute('aria-label', chinese
+    ? (open ? '关闭菜单' : '打开菜单')
+    : (open ? 'Close menu' : 'Open menu'));
 }
-languageToggle.addEventListener('click',()=>setLanguage(languageToggle.getAttribute('aria-pressed')!=='true'));
-menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')==='true';menuToggle.setAttribute('aria-expanded',String(!open));menuToggle.setAttribute('aria-label',open?'Open menu':'Close menu');mobileMenu.hidden=open});
-mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.hidden=true;menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Open menu')}));
-document.querySelector('#year').textContent=new Date().getFullYear();
+
+function setLanguage(chinese) {
+  document.documentElement.lang = chinese ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-en]').forEach(node => { node.hidden = chinese });
+  document.querySelectorAll('[data-zh]').forEach(node => { node.hidden = !chinese });
+  languageToggle.setAttribute('aria-pressed', String(chinese));
+  languageToggle.setAttribute('aria-label', chinese ? '切换到英文' : 'Switch to Chinese');
+  document.querySelector('.site-header nav').setAttribute('aria-label', chinese ? '主导航' : 'Primary navigation');
+  mobileMenu.setAttribute('aria-label', chinese ? '移动端导航' : 'Mobile navigation');
+  setMenu(!mobileMenu.hidden);
+}
+
+function readLanguage() {
+  setLanguage(new URLSearchParams(location.search).get('lang') === 'zh');
+}
+
+readLanguage();
+window.addEventListener('popstate', readLanguage);
+languageToggle.addEventListener('click', () => {
+  const chinese = document.documentElement.lang !== 'zh-CN';
+  setLanguage(chinese);
+  const url = new URL(location.href);
+  if (chinese) url.searchParams.set('lang', 'zh');
+  else url.searchParams.delete('lang');
+  // Browsers restrict history changes when previewing a local file.
+  if (url.protocol !== 'file:') history.replaceState(history.state, '', url);
+});
+menuToggle.addEventListener('click', () => setMenu(mobileMenu.hidden));
+mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+document.querySelector('#year').textContent = new Date().getFullYear();
