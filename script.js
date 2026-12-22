@@ -19,6 +19,7 @@ function setLanguage(chinese) {
   languageToggle.setAttribute('aria-label', chinese ? '切换到英文' : 'Switch to Chinese');
   document.querySelector('.site-header nav').setAttribute('aria-label', chinese ? '主导航' : 'Primary navigation');
   mobileMenu.setAttribute('aria-label', chinese ? '移动端导航' : 'Mobile navigation');
+  document.querySelector('.hero-links').setAttribute('aria-label', chinese ? '精选链接' : 'Selected links');
   setMenu(!mobileMenu.hidden);
 }
 
