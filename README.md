@@ -2,7 +2,7 @@
 
 Live site: <https://cyrus-svg.github.io/>
 
-A responsive, bilingual static portfolio built with HTML, CSS, and a small amount of JavaScript. The molecular and target-finding illustrations are original inline SVG. The page has no analytics, form collection, or third-party image assets.
+A responsive, bilingual static personal homepage built with HTML, CSS, and a small amount of JavaScript. The visual direction follows a minimal editorial layout with a centered introduction, a short research portfolio, and a compact timeline.
 
 ## Update the site
 
