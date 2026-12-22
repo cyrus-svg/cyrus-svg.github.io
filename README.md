@@ -1,18 +1,16 @@
 # Cyrus · Zhichao Deng — personal homepage
 
-A responsive, bilingual static portfolio draft built with HTML, CSS, and a small amount of JavaScript. All illustrations are drawn in CSS or inline SVG. The page has no analytics, form collection, third-party image assets, or required build step.
+Live site: <https://cyrus-svg.github.io/>
 
-## Preview
+A responsive, bilingual static portfolio built with HTML, CSS, and a small amount of JavaScript. The molecular and target-finding illustrations are original inline SVG. The page has no analytics, form collection, or third-party image assets.
 
-Open `index.html` directly in a browser, or serve this directory with any static file server.
+## Update the site
 
-## Publish with GitHub Pages
-
-This folder is only a local draft. Once the text, links, and public details are approved, place the files in the root of the intended GitHub Pages repository. A custom domain requires control of that domain's DNS and must not replace another owner's existing site.
+The homepage is published with GitHub Pages from the root of the `cyrus-svg.github.io` repository. Edit `index.html`, `style.css`, or `script.js`, then commit and push changes to the `main` branch.
 
 ## Content notes
 
-- The study and project descriptions are based on Zhichao Deng's résumé and the linked public papers.
-- Phone, email, birth date, family health history, and private collaborator details are intentionally omitted.
-- `guanxinyu.blog` was used as a layout reference only. This draft does not reuse its content or assets.
-- The Chinese and English versions can be toggled from the header.
+- Study and project descriptions are based on Zhichao Deng's résumé and linked public papers.
+- Phone, email, birth date, family health history, and private collaborator details are omitted.
+- `guanxinyu.blog` was used as a visual reference only. Its content and assets are not used here.
+- English and Chinese versions can be switched from the header.
